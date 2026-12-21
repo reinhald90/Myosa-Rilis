@@ -27,11 +27,6 @@ Myosa App（Android）官方 APK 发布页。由 FastAPI 后端驱动，具备�
   <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-agent.png" width="190" alt="Agent">
   <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-lainnya.png" width="190" alt="Lainnya">
 
-  <img src="screenshots/05-vps.png" width="190" alt="VPS">
-  <img src="screenshots/06-settings.png" width="190" alt="Settings">
-  <img src="screenshots/07-about.png" width="190" alt="About">
-  <img src="screenshots/08-phone.png" width="190" alt="Phone">
-
 <sub>截取自 1.5.1 构建（图标导航栏），连接真实服务器。</sub>
 
 </div>
