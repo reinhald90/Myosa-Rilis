@@ -71,6 +71,7 @@ Every system-changing action is surfaced as an explicit permission request. Noth
 
 | Version | Build | Highlights | File |
 |---|---|---|---|
+| **1.6.0** | 10 | Terminal-style command card, phone control Dynamic Island, 5 new features | `myosa-agent-1.6.0.apk` |
 | **1.5.1** | 9 | Icon navigation rail, inline markdown code fix | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | UI/UX polish: design tokens, new components, new header & composer | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | Inline image attachments to the model | `myosa-agent-multimodal.apk` |
