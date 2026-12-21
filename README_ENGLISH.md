@@ -33,7 +33,7 @@ Official APK distribution for Myosa App (Android). Powered by a FastAPI backend 
   <img src="screenshots/07-about.png" width="190" alt="About">
   <img src="screenshots/08-phone.png" width="190" alt="Phone">
 
-<sub>Captured from build 1.6.0 (navigation rail) against a real server.</sub>
+<sub>Captured from build 1.8.1 (navigation rail) against a real server.</sub>
 
 </div>
 
@@ -71,7 +71,8 @@ Every system-changing action is surfaced as an explicit permission request. Noth
 
 | Version | Build | Highlights | File |
 |---|---|---|---|
-| **1.6.0** | 10 | Terminal-style command card, phone control Dynamic Island, 5 new features | `myosa-agent-1.6.0.apk` |
+| **1.8.1** | 13 | Claude-style command card (`⏺ Tool(args)` + `⎿`) | `myosa-agent-1.8.1.apk` |
+| **1.6.0** | 10 | Terminal-style command card, phone control Dynamic Island, 5 new features | `myosa-agent-1.8.1.apk` |
 | **1.5.1** | 9 | Icon navigation rail, inline markdown code fix | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | UI/UX polish: design tokens, new components, new header & composer | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | Inline image attachments to the model | `myosa-agent-multimodal.apk` |
@@ -82,12 +83,12 @@ Every release includes changelog notes, file size, and `sha256` fingerprint.
 ## Verify your download
 
 ```bash
-sha256sum myosa-agent-1.6.0.apk
-# a8cbff26fdff428e091ea21348b68b78857db7cd2c029c2e85d52c761fd30fdd
+sha256sum myosa-agent-1.8.1.apk
+# 876d4557572b07386cf2fa2c7b0cce29765b0c8f6118dc32a28c313340abcf44
 ```
 
 ```powershell
-Get-FileHash myosa-agent-1.6.0.apk -Algorithm SHA256
+Get-FileHash myosa-agent-1.8.1.apk -Algorithm SHA256
 ```
 
 ## Requirements <a id="requirements"></a>
