@@ -72,7 +72,7 @@ Setiap aksi yang mengubah sistem ditampilkan sebagai permintaan izin. Tidak ada 
 | Versi | Build | Sorotan | Berkas |
 |---|---|---|---|
 | **1.8.1** | 13 | Kartu perintah gaya Claude Code (`⏺ Tool(args)` + `⎿`) | `myosa-agent-1.8.1.apk` |
-| **1.6.0** | 10 | Command card gaya terminal, Dynamic Island kendali HP, 5 fitur baru (cari, ekspor, model, prompt, ukuran teks) | `myosa-agent-1.8.1.apk` |
+| **1.6.0** | 10 | Command card gaya terminal, Dynamic Island kendali HP, 5 fitur baru (cari, ekspor, model, prompt, ukuran teks) | `myosa-agent-1.6.0.apk` |
 | 1.5.1 | 9 | Rail navigasi ikon, perbaikan kode inline markdown | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | Poles UI/UX: token desain, komponen baru, header & composer baru | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | Lampiran gambar inline ke model | `myosa-agent-multimodal.apk` |
