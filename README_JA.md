@@ -72,7 +72,7 @@ Myosa App は **Myosa Agent** の Android クライアントです。回答す�
 | バージョン | ビルド | 主な変更 | ファイル |
 |---|---|---|---|
 | **1.6.0** | 10 | ターミナル風コマンドカード、端末操作の Dynamic Island、5 つの新機能 | `myosa-agent-1.6.0.apk` |
-| **1.5.1** | 9 | アイコン式ナビゲーションレール、インラインコード表示の修正 | `myosa-agent-1.5.1.apk` |
+| **1.5.1** | 9 | アイコン式ナビゲーションレール、インラインコード表示の修正 | `myosa-agent-1.6.0.apk` |
 | 1.4.0 | 8 | UI/UX 改善：デザイントークン、新コンポーネント、ヘッダーと入力欄の刷新 | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | 画像をインラインでモデルへ送信 | `myosa-agent-multimodal.apk` |
 | 1.0.0 | 1 | 初期ビルド：ストリーミングチャット、サーバーとデバイスの操作 | `myosa-agent-v1.3.apk` |
@@ -82,12 +82,12 @@ Myosa App は **Myosa Agent** の Android クライアントです。回答す�
 ## ダウンロードの検証
 
 ```bash
-sha256sum myosa-agent-1.5.1.apk
-# d2a5e2964dde2ea3d6395b84584dad043163aed550cf678ca0182aa34afc1277
+sha256sum myosa-agent-1.6.0.apk
+# a8cbff26fdff428e091ea21348b68b78857db7cd2c029c2e85d52c761fd30fdd
 ```
 
 ```powershell
-Get-FileHash myosa-agent-1.5.1.apk -Algorithm SHA256
+Get-FileHash myosa-agent-1.6.0.apk -Algorithm SHA256
 ```
 
 ## 動作要件 <a id="requirements"></a>
