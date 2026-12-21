@@ -27,11 +27,6 @@ Distribución oficial del APK de Myosa App (Android). Con backend FastAPI, bucle
   <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-agent.png" width="190" alt="Agent">
   <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-lainnya.png" width="190" alt="Lainnya">
 
-  <img src="screenshots/05-vps.png" width="190" alt="VPS">
-  <img src="screenshots/06-settings.png" width="190" alt="Settings">
-  <img src="screenshots/07-about.png" width="190" alt="About">
-  <img src="screenshots/08-phone.png" width="190" alt="Phone">
-
 <sub>Tomadas de la compilación 1.5.1 (barra de navegación) con un servidor real.</sub>
 
 </div>
