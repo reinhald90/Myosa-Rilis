@@ -71,7 +71,8 @@ Myosa App 是 **Myosa Agent** 的 Android 客户端——它不只是回答问�
 
 | 版本 | 构建 | 亮点 | 文件 |
 |---|---|---|---|
-| **1.6.0** | 10 | 终端风格命令卡片、设备控制 Dynamic Island、5 项新功能 | `myosa-agent-1.6.0.apk` |
+| **1.8.1** | 13 | Claude 风格命令卡片（`⏺ Tool(args)` + `⎿`） | `myosa-agent-1.8.1.apk` |
+| **1.6.0** | 10 | 终端风格命令卡片、设备控制 Dynamic Island、5 项新功能 | `myosa-agent-1.8.1.apk` |
 | **1.5.1** | 9 | 图标导航栏，修复行内代码渲染 | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | UI/UX 打磨：设计令牌、新组件、全新头部与输入框 | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | 图片内联发送给模型 | `myosa-agent-multimodal.apk` |
@@ -82,12 +83,12 @@ Myosa App 是 **Myosa Agent** 的 Android 客户端——它不只是回答问�
 ## 校验下载
 
 ```bash
-sha256sum myosa-agent-1.6.0.apk
-# a8cbff26fdff428e091ea21348b68b78857db7cd2c029c2e85d52c761fd30fdd
+sha256sum myosa-agent-1.8.1.apk
+# 876d4557572b07386cf2fa2c7b0cce29765b0c8f6118dc32a28c313340abcf44
 ```
 
 ```powershell
-Get-FileHash myosa-agent-1.6.0.apk -Algorithm SHA256
+Get-FileHash myosa-agent-1.8.1.apk -Algorithm SHA256
 ```
 
 ## 系统要求 <a id="requirements"></a>
