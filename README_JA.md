@@ -23,10 +23,9 @@ Myosa App（Android）公式 APK 配布ページ。FastAPI バックエンド、
 
 <div align="center">
 
-  <img src="screenshots/01-chat.png" width="190" alt="Chat">
-  <img src="screenshots/02-agent.png" width="190" alt="Agent">
-  <img src="screenshots/03-files.png" width="190" alt="Files">
-  <img src="screenshots/04-terminal.png" width="190" alt="Terminal">
+  <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-chat.png" width="190" alt="Chat">
+  <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-agent.png" width="190" alt="Agent">
+  <img src="https://raw.githubusercontent.com/reinhald90/Myosa-Rilis/main/screenshots/v190-lainnya.png" width="190" alt="Lainnya">
 
   <img src="screenshots/05-vps.png" width="190" alt="VPS">
   <img src="screenshots/06-settings.png" width="190" alt="Settings">
