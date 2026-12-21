@@ -72,7 +72,7 @@ Myosa App は **Myosa Agent** の Android クライアントです。回答す�
 | バージョン | ビルド | 主な変更 | ファイル |
 |---|---|---|---|
 | **1.8.1** | 13 | Claude 風コマンドカード（`⏺ Tool(args)` + `⎿`） | `myosa-agent-1.8.1.apk` |
-| **1.6.0** | 10 | ターミナル風コマンドカード、端末操作の Dynamic Island、5 つの新機能 | `myosa-agent-1.8.1.apk` |
+| **1.6.0** | 10 | ターミナル風コマンドカード、端末操作の Dynamic Island、5 つの新機能 | `myosa-agent-1.6.0.apk` |
 | **1.5.1** | 9 | アイコン式ナビゲーションレール、インラインコード表示の修正 | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | UI/UX 改善：デザイントークン、新コンポーネント、ヘッダーと入力欄の刷新 | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | 画像をインラインでモデルへ送信 | `myosa-agent-multimodal.apk` |
