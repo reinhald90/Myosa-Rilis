@@ -71,7 +71,8 @@ Cada acción que modifica el sistema se muestra como una solicitud de permiso. N
 
 | Versión | Build | Novedades | Archivo |
 |---|---|---|---|
-| **1.6.0** | 10 | Tarjeta de comando estilo terminal, Dynamic Island de control, 5 funciones nuevas | `myosa-agent-1.6.0.apk` |
+| **1.8.1** | 13 | Tarjeta de comando estilo Claude (`⏺ Tool(args)` + `⎿`) | `myosa-agent-1.8.1.apk` |
+| **1.6.0** | 10 | Tarjeta de comando estilo terminal, Dynamic Island de control, 5 funciones nuevas | `myosa-agent-1.8.1.apk` |
 | **1.5.1** | 9 | Barra de navegación con iconos, corrección de código en línea en markdown | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | Pulido de UI/UX: tokens de diseño, componentes nuevos, cabecera y compositor | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | Adjuntar imágenes en línea al modelo | `myosa-agent-multimodal.apk` |
@@ -82,12 +83,12 @@ Cada versión incluye notas de cambios, tamaño del archivo y huella `sha256`.
 ## Verifica tu descarga
 
 ```bash
-sha256sum myosa-agent-1.6.0.apk
-# a8cbff26fdff428e091ea21348b68b78857db7cd2c029c2e85d52c761fd30fdd
+sha256sum myosa-agent-1.8.1.apk
+# 876d4557572b07386cf2fa2c7b0cce29765b0c8f6118dc32a28c313340abcf44
 ```
 
 ```powershell
-Get-FileHash myosa-agent-1.6.0.apk -Algorithm SHA256
+Get-FileHash myosa-agent-1.8.1.apk -Algorithm SHA256
 ```
 
 ## Requisitos <a id="requisitos"></a>
