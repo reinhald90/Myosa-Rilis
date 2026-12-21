@@ -71,6 +71,7 @@ Myosa App 是 **Myosa Agent** 的 Android 客户端——它不只是回答问�
 
 | 版本 | 构建 | 亮点 | 文件 |
 |---|---|---|---|
+| **1.6.0** | 10 | 终端风格命令卡片、设备控制 Dynamic Island、5 项新功能 | `myosa-agent-1.6.0.apk` |
 | **1.5.1** | 9 | 图标导航栏，修复行内代码渲染 | `myosa-agent-1.5.1.apk` |
 | 1.4.0 | 8 | UI/UX 打磨：设计令牌、新组件、全新头部与输入框 | `myosa-agent-1.4.0.apk` |
 | 1.0.0 | 1 | 图片内联发送给模型 | `myosa-agent-multimodal.apk` |
